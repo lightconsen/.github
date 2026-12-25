@@ -3,7 +3,7 @@
 **Local-first AI software.** We build applications that put an AI agent on the user's own
 machine — their files, data and API keys stay on their own device.
 
-LightConsen LLC · Wyoming, United States · [lightconsen.com](https://lightconsen.com)
+LightConsen LLC · [lightconsen.com](https://lightconsen.com)
 
 ## Products
 
@@ -19,7 +19,4 @@ checked against each vendor's own published pages and dated on every row.
 
 ## Contact
 
-- General and business — **hi@lightconsen.com**
-- Product support — **support@lightconsen.com**
-
-LightConsen LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA
+- **hi@lightconsen.com**
